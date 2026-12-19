@@ -73,3 +73,8 @@ xcodebuild test \
 ```
 
 Unit tests validate view-model behaviors, service error handling, and async flows; UI tests are currently skipped while the interface evolves. Review the generated coverage report in Xcode’s Report navigator to ensure the project stays above the 60% target.
+
+## Docs
+
+- [Overview](docs/OVERVIEW.md) - what it is and its status
+- [Roadmap](docs/ROADMAP.md) - no active work
